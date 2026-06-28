@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FitVers_Pro – Premium bodybuilding and fitness website with workout plans, nutrition guides, protein tables, and body calculators." />
+  <meta name="keywords" content="fitness, bodybuilding, workout, nutrition, protein, BMI, gym" />
+  <title>FitVers_Pro – Build Your Best Body</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">FitVers<span>Pro</span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-tag">Building Your Best Body…</p>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div id="scroll-progress"></div>
+
+  <!-- NAVIGATION -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">FitVers<span>Pro</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"       class="nav-item active">Home</a></li>
+        <li><a href="#workout"    class="nav-item">Workout</a></li>
+        <li><a href="#nutrition"  class="nav-item">Nutrition</a></li>
+        <li><a href="#protein"    class="nav-item">Protein Guide</a></li>
+        <li><a href="#calculator" class="nav-item">Calculators</a></li>
+        <li><a href="#motivation" class="nav-item">Motivation</a></li>
+        <li><a href="#gallery"    class="nav-item">Gallery</a></li>
+        <li><a href="#faq"        class="nav-item">FAQ</a></li>
+        <li><a href="#contact"    class="nav-item">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="dark-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+          <span id="dark-icon">☀️</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-bg-anim"></div>
+      <div class="hero-illustration" aria-hidden="true">
+        <svg viewBox="0 0 420 220" xmlns="http://www.w3.org/2000/svg" class="dumbbell-svg">
+          <rect x="10"  y="70" width="30" height="80" rx="6" fill="url(#gold)" opacity=".9"/>
+          <rect x="30"  y="82" width="18" height="56" rx="4" fill="url(#red)"  opacity=".8"/>
+          <rect x="48"  y="103" width="324" height="14" rx="7" fill="url(#bar)"/>
+          <rect x="372" y="82"  width="18" height="56" rx="4" fill="url(#red)"  opacity=".8"/>
+          <rect x="380" y="70"  width="30" height="80" rx="6" fill="url(#gold)" opacity=".9"/>
+          <line x1="160" y1="103" x2="160" y2="117" stroke="#555" stroke-width="2"/>
+          <line x1="175" y1="103" x2="175" y2="117" stroke="#555" stroke-width="2"/>
+          <line x1="190" y1="103" x2="190" y2="117" stroke="#555" stroke-width="2"/>
+          <line x1="245" y1="103" x2="245" y2="117" stroke="#555" stroke-width="2"/>
+          <line x1="260" y1="103" x2="260" y2="117" stroke="#555" stroke-width="2"/>
+          <ellipse cx="210" cy="175" rx="160" ry="18" fill="#e63333" opacity=".15"/>
+          <defs>
+            <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%"   stop-color="#FFD700"/>
+              <stop offset="100%" stop-color="#B8860B"/>
+            </linearGradient>
+            <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%"   stop-color="#e63333"/>
+              <stop offset="100%" stop-color="#8b0000"/>
+            </linearGradient>
+            <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%"   stop-color="#888"/>
+              <stop offset="50%"  stop-color="#ddd"/>
+              <stop offset="100%" stop-color="#666"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">🔥 Premium Fitness Platform</p>
+        <h1 class="hero-title">Build Your<br><span class="gradient-text">Best Body</span></h1>
+        <p class="hero-subtitle">Science-backed workouts · Expert nutrition · Real results</p>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num" data-target="50">0</span><span>K+</span><small>Members</small></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="200">0</span><span>+</span><small>Workouts</small></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-target="98">0</span><span>%</span><small>Satisfaction</small></div>
+        </div>
+        <div class="hero-cta">
+          <a href="#calculator" class="btn btn-primary">Join Now 🚀</a>
+          <a href="#workout"    class="btn btn-outline">Explore Workouts</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKOUT SECTION -->
+    <section id="workout" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Training</span>
+          <h2 class="section-title">Workout <span class="gradient-text">Programs</span></h2>
+          <p class="section-sub">Every muscle. Every goal. Expertly programmed.</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="workout-card reveal">
+            <div class="card-img chest-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><ellipse cx="80" cy="60" rx="60" ry="45" fill="url(#cg1)" opacity=".6"/><path d="M40 70 Q80 30 120 70" stroke="#e63333" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="80" cy="55" r="15" fill="#e63333" opacity=".3"/><defs><radialGradient id="cg1"><stop offset="0%" stop-color="#e63333"/><stop offset="100%" stop-color="#1a1a1a"/></radialGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Chest 💪</h3>
+              <div class="card-meta"><span class="diff diff-inter">Intermediate</span><span>4 Sets · 10–12 Reps</span></div>
+              <ul class="exercise-list"><li>Bench Press</li><li>Incline Dumbbell Press</li><li>Cable Flyes</li><li>Push-ups</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Keep shoulder blades retracted to protect joints and maximise pec engagement.</p>
+              <span class="rest-time">⏱ Rest: 60–90 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img back-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><rect x="50" y="20" width="60" height="80" rx="20" fill="url(#bg1)" opacity=".5"/><line x1="80" y1="25" x2="80" y2="95" stroke="#FFD700" stroke-width="3"/><line x1="55" y1="50" x2="105" y2="50" stroke="#FFD700" stroke-width="2" stroke-dasharray="4"/><defs><radialGradient id="bg1"><stop offset="0%" stop-color="#FFD700"/><stop offset="100%" stop-color="#1a1a1a"/></radialGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Back 🏋️</h3>
+              <div class="card-meta"><span class="diff diff-inter">Intermediate</span><span>4 Sets · 8–10 Reps</span></div>
+              <ul class="exercise-list"><li>Deadlifts</li><li>Pull-ups</li><li>Bent-over Rows</li><li>Lat Pulldowns</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Drive your elbows into your pockets on all pulling movements.</p>
+              <span class="rest-time">⏱ Rest: 90–120 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img biceps-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><path d="M50 100 Q45 55 80 35 Q115 55 110 100" fill="url(#bicg)" opacity=".7"/><circle cx="80" cy="42" r="12" fill="#e63333" opacity=".5"/><defs><linearGradient id="bicg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e63333"/><stop offset="100%" stop-color="#2a0000"/></linearGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Biceps 💪</h3>
+              <div class="card-meta"><span class="diff diff-beg">Beginner</span><span>3 Sets · 12–15 Reps</span></div>
+              <ul class="exercise-list"><li>Barbell Curl</li><li>Hammer Curl</li><li>Concentration Curl</li><li>Cable Curl</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Fully extend at the bottom – don't cheat the range of motion.</p>
+              <span class="rest-time">⏱ Rest: 60 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img triceps-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><path d="M55 100 Q50 50 80 30 Q110 50 105 100 Q80 85 55 100Z" fill="url(#tricg)" opacity=".7"/><defs><linearGradient id="tricg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFD700"/><stop offset="100%" stop-color="#5c4000"/></linearGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Triceps 🔱</h3>
+              <div class="card-meta"><span class="diff diff-beg">Beginner</span><span>3 Sets · 12 Reps</span></div>
+              <ul class="exercise-list"><li>Skull Crushers</li><li>Tricep Pushdowns</li><li>Overhead Extension</li><li>Dips</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Keep elbows tucked tight and squeeze at full extension.</p>
+              <span class="rest-time">⏱ Rest: 60 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img shoulders-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><ellipse cx="80" cy="80" rx="55" ry="30" fill="url(#shg)" opacity=".5"/><circle cx="80" cy="50" r="22" fill="url(#shg)" opacity=".7"/><defs><radialGradient id="shg"><stop offset="0%" stop-color="#e63333"/><stop offset="100%" stop-color="#1a1a1a"/></radialGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Shoulders 🎯</h3>
+              <div class="card-meta"><span class="diff diff-inter">Intermediate</span><span>4 Sets · 10 Reps</span></div>
+              <ul class="exercise-list"><li>Overhead Press</li><li>Lateral Raises</li><li>Front Raises</li><li>Rear Delt Flyes</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Light weight, perfect form for lateral raises – your rotator cuff will thank you.</p>
+              <span class="rest-time">⏱ Rest: 60–90 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img legs-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><rect x="55" y="10" width="50" height="70" rx="15" fill="url(#legg)" opacity=".6"/><rect x="55" y="70" width="22" height="45" rx="8" fill="url(#legg)" opacity=".8"/><rect x="83" y="70" width="22" height="45" rx="8" fill="url(#legg)" opacity=".8"/><defs><linearGradient id="legg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFD700"/><stop offset="100%" stop-color="#1a1a1a"/></linearGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Legs 🦵</h3>
+              <div class="card-meta"><span class="diff diff-adv">Advanced</span><span>5 Sets · 8–12 Reps</span></div>
+              <ul class="exercise-list"><li>Squats</li><li>Leg Press</li><li>Romanian Deadlift</li><li>Leg Curls &amp; Extensions</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Never skip leg day – largest muscle group drives overall hormone release.</p>
+              <span class="rest-time">⏱ Rest: 90–120 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img abs-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg">
+                <rect x="60" y="15" width="40" height="18" rx="6" fill="#e63333" opacity=".7"/>
+                <rect x="60" y="39" width="40" height="18" rx="6" fill="#e63333" opacity=".6"/>
+                <rect x="60" y="63" width="40" height="18" rx="6" fill="#e63333" opacity=".5"/>
+                <rect x="60" y="87" width="40" height="18" rx="6" fill="#e63333" opacity=".4"/>
+                <line x1="80" y1="15" x2="80" y2="105" stroke="#FFD700" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <h3>Abs 🔥</h3>
+              <div class="card-meta"><span class="diff diff-beg">Beginner</span><span>4 Sets · 20 Reps</span></div>
+              <ul class="exercise-list"><li>Crunches</li><li>Plank</li><li>Leg Raises</li><li>Russian Twists</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Abs are built in the gym but revealed in the kitchen.</p>
+              <span class="rest-time">⏱ Rest: 30–45 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img forearms-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><path d="M60 110 Q50 60 80 20 Q110 60 100 110Z" fill="url(#fag)" opacity=".65"/><defs><linearGradient id="fag" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#888"/><stop offset="100%" stop-color="#222"/></linearGradient></defs></svg>
+            </div>
+            <div class="card-body">
+              <h3>Forearms 💎</h3>
+              <div class="card-meta"><span class="diff diff-beg">Beginner</span><span>3 Sets · 15 Reps</span></div>
+              <ul class="exercise-list"><li>Wrist Curls</li><li>Reverse Curls</li><li>Farmer's Walk</li><li>Grip Squeezes</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Strong forearms improve grip across every compound lift.</p>
+              <span class="rest-time">⏱ Rest: 45 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img fullbody-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><circle cx="80" cy="22" r="14" fill="#FFD700" opacity=".8"/><line x1="80" y1="36" x2="80" y2="80" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/><line x1="50" y1="52" x2="110" y2="52" stroke="#e63333" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="80" x2="55" y2="110" stroke="#FFD700" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="80" x2="105" y2="110" stroke="#FFD700" stroke-width="4" stroke-linecap="round"/></svg>
+            </div>
+            <div class="card-body">
+              <h3>Full Body ⚡</h3>
+              <div class="card-meta"><span class="diff diff-inter">Intermediate</span><span>3 Sets · 10 Reps</span></div>
+              <ul class="exercise-list"><li>Power Cleans</li><li>Thrusters</li><li>Pull-ups</li><li>Burpees</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Perfect for time-strapped days – maximises hormonal response in minimal time.</p>
+              <span class="rest-time">⏱ Rest: 60 s</span>
+            </div>
+          </div>
+
+          <div class="workout-card reveal">
+            <div class="card-img cardio-img">
+              <svg viewBox="0 0 160 120" xmlns="http://www.w3.org/2000/svg"><polyline points="10,70 40,70 55,30 70,90 85,50 100,70 150,70" stroke="#e63333" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="85" cy="50" r="6" fill="#FFD700"/></svg>
+            </div>
+            <div class="card-body">
+              <h3>Cardio ❤️‍🔥</h3>
+              <div class="card-meta"><span class="diff diff-beg">All Levels</span><span>20–45 Min Sessions</span></div>
+              <ul class="exercise-list"><li>HIIT Intervals</li><li>Treadmill Sprints</li><li>Jump Rope</li><li>Cycling</li></ul>
+              <p class="tip">💡 <strong>Tip:</strong> Keep 2–3 cardio sessions per week to protect muscle and burn fat.</p>
+              <span class="rest-time">⏱ Low intensity on off days</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weekly Routine -->
+        <div class="section-header reveal" style="margin-top:5rem">
+          <span class="badge">Schedule</span>
+          <h2 class="section-title">Weekly <span class="gradient-text">Split</span></h2>
+        </div>
+        <div class="weekly-grid">
+          <div class="day-card reveal"><span class="day-label">MON</span><h4>Chest &amp; Triceps</h4><p>Volume push day – max pec stimulation</p></div>
+          <div class="day-card reveal"><span class="day-label">TUE</span><h4>Back &amp; Biceps</h4><p>Compound pulls – build that V-taper</p></div>
+          <div class="day-card reveal"><span class="day-label">WED</span><h4>Legs 🦵</h4><p>Squat heavy, grow everywhere</p></div>
+          <div class="day-card reveal"><span class="day-label">THU</span><h4>Shoulders</h4><p>Press, raise, grow – 360° delts</p></div>
+          <div class="day-card reveal"><span class="day-label">FRI</span><h4>Chest &amp; Back</h4><p>Power supersets for thickness</p></div>
+          <div class="day-card reveal"><span class="day-label">SAT</span><h4>Arms &amp; Abs</h4><p>Detail work – arms &amp; core definition</p></div>
+          <div class="day-card rest-card reveal"><span class="day-label">SUN</span><h4>Rest &amp; Recovery ☮️</h4><p>Eat, sleep, and grow</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUTRITION SECTION -->
+    <section id="nutrition" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Nutrition</span>
+          <h2 class="section-title">Fuel Your <span class="gradient-text">Gains</span></h2>
+          <p class="section-sub">What you eat is 70% of the result.</p>
+        </div>
+        <div class="nutrition-grid">
+          <div class="nutrition-card reveal"><div class="nut-icon">🍳</div><h4>Breakfast</h4><p>Oats, eggs, banana, whey shake – start anabolic from the first hour.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🍗</div><h4>Lunch</h4><p>Grilled chicken, brown rice, mixed greens – balanced macro plate.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🐟</div><h4>Dinner</h4><p>Salmon, sweet potato, steamed broccoli – omega-3s aid overnight recovery.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🥜</div><h4>Snacks</h4><p>Greek yogurt, almonds, cottage cheese, peanut butter on rice cakes.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🍎</div><h4>Fruits</h4><p>Bananas (pre-workout), berries (antioxidants), oranges (vitamin C).</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🥦</div><h4>Vegetables</h4><p>Spinach, broccoli, kale – micronutrient density without the calories.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🥑</div><h4>Healthy Fats</h4><p>Avocado, olive oil, nuts, flaxseeds – essential for testosterone production.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🌾</div><h4>Carbohydrates</h4><p>Oats, sweet potato, brown rice, quinoa – slow-release energy for training.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">🥩</div><h4>Protein Sources</h4><p>Eggs, chicken, fish, lentils, paneer – hit 1.6–2.2 g/kg bodyweight daily.</p></div>
+          <div class="nutrition-card reveal"><div class="nut-icon">💧</div><h4>Hydration Tips</h4><p>Drink 35 ml per kg bodyweight. Add electrolytes during intense sessions.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROTEIN GUIDE -->
+    <section id="protein" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Protein Guide</span>
+          <h2 class="section-title">Top Protein <span class="gradient-text">Sources</span></h2>
+          <p class="section-sub">Per 100 g serving – ranked by quality and bioavailability.</p>
+        </div>
+        <div class="table-wrapper reveal">
+          <table class="protein-table">
+            <thead>
+              <tr><th>Food</th><th>Protein (g)</th><th>Calories (kcal)</th><th>Key Benefit</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>🥚 Whole Egg</td><td>13 g</td><td>155</td><td>Complete amino-acid profile, high bioavailability</td></tr>
+              <tr><td>🍗 Chicken Breast</td><td>31 g</td><td>165</td><td>Lean, versatile, very high protein density</td></tr>
+              <tr><td>🐟 Tuna (canned)</td><td>29 g</td><td>128</td><td>Omega-3 fatty acids, muscle repair</td></tr>
+              <tr><td>🥛 Milk (whole)</td><td>3.4 g</td><td>61</td><td>Calcium + casein for overnight recovery</td></tr>
+              <tr><td>🧀 Paneer</td><td>18 g</td><td>265</td><td>Slow-digesting protein, gut health</td></tr>
+              <tr><td>🟤 Tofu (firm)</td><td>8 g</td><td>76</td><td>Plant-based, cholesterol-free</td></tr>
+              <tr><td>🫘 Soybean (cooked)</td><td>17 g</td><td>173</td><td>Complete plant protein, isoflavones</td></tr>
+              <tr><td>🥜 Peanut Butter</td><td>25 g</td><td>588</td><td>Protein + healthy fats, calorie-dense</td></tr>
+              <tr><td>🌰 Almonds</td><td>21 g</td><td>579</td><td>Vitamin E, magnesium, heart health</td></tr>
+              <tr><td>🥤 Whey Protein</td><td>80 g</td><td>400</td><td>Fastest absorption – ideal post-workout</td></tr>
+              <tr><td>🫙 Greek Yogurt</td><td>10 g</td><td>59</td><td>Probiotics + protein, snack-friendly</td></tr>
+              <tr><td>🫘 Lentils (cooked)</td><td>9 g</td><td>116</td><td>Fibre + iron, budget-friendly</td></tr>
+              <tr><td>🫘 Chickpeas</td><td>9 g</td><td>164</td><td>Complex carbs + protein combo</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATORS -->
+    <section id="calculator" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Tools</span>
+          <h2 class="section-title">Body <span class="gradient-text">Calculators</span></h2>
+          <p class="section-sub">Know your numbers. Train with precision.</p>
+        </div>
+        <div class="calc-tabs reveal">
+          <button class="calc-tab active" data-tab="bmi">BMI</button>
+          <button class="calc-tab" data-tab="protein">Protein</button>
+          <button class="calc-tab" data-tab="water">Water</button>
+          <button class="calc-tab" data-tab="calories">Calories</button>
+        </div>
+
+        <div class="calc-panel active" id="tab-bmi">
+          <div class="calc-card">
+            <h3>🏋️ BMI Calculator</h3>
+            <div class="calc-form">
+              <label>Height (cm)<input type="number" id="bmi-height" placeholder="e.g. 175" min="100" max="250"/></label>
+              <label>Weight (kg)<input type="number" id="bmi-weight" placeholder="e.g. 75" min="20" max="300"/></label>
+              <button class="btn btn-primary" onclick="calcBMI()">Calculate BMI</button>
+            </div>
+            <div class="calc-result" id="bmi-result"></div>
+          </div>
+        </div>
+
+        <div class="calc-panel" id="tab-protein">
+          <div class="calc-card">
+            <h3>🥩 Daily Protein Calculator</h3>
+            <div class="calc-form">
+              <label>Weight (kg)<input type="number" id="pro-weight" placeholder="e.g. 75" min="20" max="300"/></label>
+              <label>Goal
+                <select id="pro-goal">
+                  <option value="loss">Fat Loss</option>
+                  <option value="maintain">Maintenance</option>
+                  <option value="gain">Muscle Gain</option>
+                </select>
+              </label>
+              <button class="btn btn-primary" onclick="calcProtein()">Calculate</button>
+            </div>
+            <div class="calc-result" id="protein-result"></div>
+          </div>
+        </div>
+
+        <div class="calc-panel" id="tab-water">
+          <div class="calc-card">
+            <h3>💧 Water Intake Calculator</h3>
+            <div class="calc-form">
+              <label>Weight (kg)<input type="number" id="water-weight" placeholder="e.g. 75" min="20" max="300"/></label>
+              <button class="btn btn-primary" onclick="calcWater()">Calculate</button>
+            </div>
+            <div class="calc-result" id="water-result"></div>
+          </div>
+        </div>
+
+        <div class="calc-panel" id="tab-calories">
+          <div class="calc-card">
+            <h3>🔥 Daily Calorie Calculator</h3>
+            <div class="calc-form">
+              <label>Age<input type="number" id="cal-age" placeholder="e.g. 25" min="10" max="100"/></label>
+              <label>Gender
+                <select id="cal-gender">
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </label>
+              <label>Height (cm)<input type="number" id="cal-height" placeholder="e.g. 175"/></label>
+              <label>Weight (kg)<input type="number" id="cal-weight" placeholder="e.g. 75"/></label>
+              <label>Activity Level
+                <select id="cal-activity">
+                  <option value="1.2">Sedentary</option>
+                  <option value="1.375">Light (1–3×/wk)</option>
+                  <option value="1.55">Moderate (3–5×/wk)</option>
+                  <option value="1.725">Very Active (6–7×/wk)</option>
+                  <option value="1.9">Athlete / 2×/day</option>
+                </select>
+              </label>
+              <button class="btn btn-primary" onclick="calcCalories()">Calculate</button>
+            </div>
+            <div class="calc-result" id="calories-result"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTIVATION SECTION -->
+    <section id="motivation" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Mindset</span>
+          <h2 class="section-title">Daily <span class="gradient-text">Motivation</span></h2>
+        </div>
+        <div class="quotes-grid">
+          <div class="quote-card reveal"><div class="quote-mark">"</div><p>No Pain, No Gain.</p><span>— Arnold Schwarzenegger</span></div>
+          <div class="quote-card reveal"><div class="quote-mark">"</div><p>Discipline Beats Motivation Every Time.</p><span>— FitVers_Pro</span></div>
+          <div class="quote-card reveal"><div class="quote-mark">"</div><p>Train Hard. Stay Strong. Live Longer.</p><span>— Lee Haney</span></div>
+          <div class="quote-card reveal"><div class="quote-mark">"</div><p>Every Rep Counts. Every Set Matters.</p><span>— FitVers_Pro</span></div>
+          <div class="quote-card reveal"><div class="quote-mark">"</div><p>Success Starts with Consistency.</p><span>— Dorian Yates</span></div>
+          <div class="quote-card reveal"><div class="quote-mark">"</div><p>The body achieves what the mind believes.</p><span>— Napoleon Hill</span></div>
+        </div>
+
+        <div class="section-header reveal" style="margin-top:5rem">
+          <span class="badge">Tips</span>
+          <h2 class="section-title">20 Premium <span class="gradient-text">Fitness Tips</span></h2>
+        </div>
+        <div class="tips-grid">
+          <div class="tip-card reveal"><span class="tip-num">01</span><p>Warm up 10 minutes before every workout to prevent injury.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">02</span><p>Prioritise compound movements – they trigger the most growth.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">03</span><p>Sleep 7–9 hours. Muscle grows during rest, not during training.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">04</span><p>Progressive overload: add weight or reps every 1–2 weeks.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">05</span><p>Eat protein within 30–60 minutes post-workout for recovery.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">06</span><p>Stay hydrated – even 2% dehydration drops performance by 20%.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">07</span><p>Track your lifts in a journal – data drives progress.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">08</span><p>Mind-muscle connection: slow the eccentric (lowering) phase.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">09</span><p>Don't skip leg day – it boosts total-body testosterone.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">10</span><p>Creatine monohydrate is one of the few supplements with elite evidence.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">11</span><p>Eat whole foods 80% of the time – leave room for life.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">12</span><p>Master form before adding load – bad habits compound too.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">13</span><p>Deload every 8–12 weeks to let joints and CNS recover.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">14</span><p>Cardio after weights: spare glycogen for your lifts first.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">15</span><p>Social accountability doubles adherence – find a gym partner.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">16</span><p>Stretch hip flexors daily – sitting shortens them and limits squats.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">17</span><p>Fibre (25–30 g/day) keeps your gut healthy and hormones balanced.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">18</span><p>Cut alcohol: it suppresses protein synthesis for 24 hours.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">19</span><p>Manage stress – cortisol is a muscle-wasting hormone.</p></div>
+          <div class="tip-card reveal"><span class="tip-num">20</span><p>Be patient. Visible transformation takes 3–6 months of consistency.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Gallery</span>
+          <h2 class="section-title">Fitness <span class="gradient-text">Gallery</span></h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal" data-title="Bodybuilding">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#1a0a0a"/><circle cx="150" cy="85" r="30" fill="#e63333" opacity=".7"/><rect x="90" y="115" width="120" height="70" rx="20" fill="#e63333" opacity=".5"/><ellipse cx="150" cy="185" rx="90" ry="12" fill="#e63333" opacity=".2"/><text x="150" y="150" text-anchor="middle" fill="#FFD700" font-size="13" font-family="sans-serif">BODYBUILDING</text></svg>
+            <div class="gallery-overlay"><span>Bodybuilding 💪</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Gym Life">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#0a0a1a"/><rect x="30" y="80" width="240" height="12" rx="6" fill="#666"/><rect x="10" y="60" width="40" height="52" rx="8" fill="#FFD700" opacity=".8"/><rect x="250" y="60" width="40" height="52" rx="8" fill="#FFD700" opacity=".8"/><text x="150" y="150" text-anchor="middle" fill="#FFD700" font-size="13" font-family="sans-serif">GYM LIFE</text></svg>
+            <div class="gallery-overlay"><span>Gym Life 🏋️</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Dumbbells">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#0a1a0a"/><rect x="40" y="85" width="220" height="30" rx="15" fill="#888"/><rect x="20" y="65" width="50" height="70" rx="10" fill="#e63333" opacity=".8"/><rect x="230" y="65" width="50" height="70" rx="10" fill="#e63333" opacity=".8"/><text x="150" y="170" text-anchor="middle" fill="#FFD700" font-size="13" font-family="sans-serif">DUMBBELLS</text></svg>
+            <div class="gallery-overlay"><span>Dumbbells 🏋️</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Cardio">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#1a0a1a"/><polyline points="20,120 70,120 95,60 120,140 145,90 170,120 250,120 280,120" stroke="#e63333" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="145" cy="90" r="8" fill="#FFD700"/><text x="150" y="170" text-anchor="middle" fill="#FFD700" font-size="13" font-family="sans-serif">CARDIO ZONE</text></svg>
+            <div class="gallery-overlay"><span>Cardio Zone ❤️‍🔥</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Healthy Food">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#0a1a05"/><circle cx="150" cy="95" r="65" fill="none" stroke="#4a9e4a" stroke-width="6"/><circle cx="110" cy="80" r="18" fill="#e63333" opacity=".8"/><circle cx="170" cy="75" r="14" fill="#FFD700" opacity=".8"/><rect x="120" y="95" width="60" height="40" rx="8" fill="#8B4513" opacity=".7"/><text x="150" y="180" text-anchor="middle" fill="#4a9e4a" font-size="13" font-family="sans-serif">HEALTHY FOOD</text></svg>
+            <div class="gallery-overlay"><span>Healthy Food 🥗</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Workout Sessions">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#1a1a0a"/><circle cx="150" cy="55" r="22" fill="#FFD700" opacity=".7"/><line x1="150" y1="77" x2="150" y2="130" stroke="#FFD700" stroke-width="6" stroke-linecap="round"/><line x1="100" y1="100" x2="200" y2="100" stroke="#e63333" stroke-width="5" stroke-linecap="round"/><line x1="150" y1="130" x2="120" y2="170" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/><line x1="150" y1="130" x2="180" y2="170" stroke="#FFD700" stroke-width="5" stroke-linecap="round"/><text x="150" y="190" text-anchor="middle" fill="#FFD700" font-size="11" font-family="sans-serif">WORKOUT SESSION</text></svg>
+            <div class="gallery-overlay"><span>Sessions ⚡</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Strength Training">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#1a0505"/><polygon points="150,15 185,90 275,90 205,140 230,215 150,165 70,215 95,140 25,90 115,90" fill="#FFD700" opacity=".7"/><text x="150" y="115" text-anchor="middle" fill="#1a0000" font-size="18" font-weight="bold" font-family="sans-serif">STRONG</text></svg>
+            <div class="gallery-overlay"><span>Strength 🌟</span></div>
+          </div>
+          <div class="gallery-item reveal" data-title="Transformation">
+            <svg viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="200" fill="#050515"/><rect x="20" y="40" width="100" height="120" rx="15" fill="#333"/><rect x="180" y="25" width="100" height="135" rx="15" fill="#e63333" opacity=".7"/><line x1="140" y1="100" x2="165" y2="100" stroke="#FFD700" stroke-width="3"/><polygon points="162,93 175,100 162,107" fill="#FFD700"/><text x="70" y="178" text-anchor="middle" fill="#aaa" font-size="11" font-family="sans-serif">BEFORE</text><text x="230" y="178" text-anchor="middle" fill="#FFD700" font-size="11" font-family="sans-serif">AFTER</text></svg>
+            <div class="gallery-overlay"><span>Transformation 🔥</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" aria-modal="true" role="dialog">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">✕</button>
+      <div class="lightbox-inner" id="lightbox-inner"></div>
+      <p class="lightbox-title" id="lightbox-title"></p>
+    </div>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">FAQ</span>
+          <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item reveal"><button class="faq-q">How much protein do I need per day?<span class="faq-icon">+</span></button><div class="faq-a"><p>Aim for 1.6–2.2 g per kg of bodyweight for muscle growth. For a 75 kg person that's 120–165 g/day. Spread this over 4–5 meals for optimal muscle protein synthesis.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">How many days a week should I train?<span class="faq-icon">+</span></button><div class="faq-a"><p>3–5 days is the sweet spot for most people. Beginners benefit from 3 full-body sessions; intermediate/advanced lifters can use 4–5 day splits. More isn't always better – recovery is where growth happens.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">What's the best exercise for weight loss?<span class="faq-icon">+</span></button><div class="faq-a"><p>A calorie deficit is non-negotiable. Combine strength training (to preserve muscle) with 2–3 cardio sessions per week. Compound lifts burn the most calories during and after training.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">How long does it take to build noticeable muscle?<span class="faq-icon">+</span></button><div class="faq-a"><p>Beginners typically see visible changes in 8–12 weeks with consistent training and nutrition. Significant body composition changes take 3–6 months. Progress accelerates the better your sleep, diet, and programming are.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">How much sleep do I need for optimal gains?<span class="faq-icon">+</span></button><div class="faq-a"><p>7–9 hours per night. Growth hormone peaks during deep sleep (stages 3–4). Chronic sleep deprivation elevates cortisol, suppresses testosterone, and significantly impairs muscle protein synthesis.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">Should I do cardio on rest days?<span class="faq-icon">+</span></button><div class="faq-a"><p>Light cardio (walking, cycling at 50–60% HR max) on rest days promotes active recovery and reduces soreness without impeding muscle repair. Avoid intense cardio back-to-back with heavy leg days.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">Is creatine safe to use?<span class="faq-icon">+</span></button><div class="faq-a"><p>Yes – creatine monohydrate is the most-studied supplement in sports science. 3–5 g daily improves strength, power output, and recovery. No loading phase necessary. Drink extra water when supplementing.</p></div></div>
+          <div class="faq-item reveal"><button class="faq-q">Can I build muscle on a vegetarian diet?<span class="faq-icon">+</span></button><div class="faq-a"><p>Absolutely. Combine complementary protein sources (rice + lentils, tofu + quinoa) and consider supplementing with B12 and creatine. Soy, tempeh, and seitan are high-quality plant proteins.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge">Contact</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        </div>
+        <div class="contact-wrapper">
+          <div class="contact-info reveal">
+            <h3>Connect With Us</h3>
+            <div class="info-item"><span>📍</span><p>FitVers HQ, 42 Iron Street, Mumbai 400001</p></div>
+            <div class="info-item"><span>✉️</span><p>hello@fitverspro.com</p></div>
+            <div class="info-item"><span>📞</span><p>+91 98765 43210</p></div>
+            <div class="social-icons">
+              <a href="#" aria-label="Instagram" class="social-icon">📸</a>
+              <a href="#" aria-label="YouTube"    class="social-icon">▶️</a>
+              <a href="#" aria-label="Twitter"    class="social-icon">🐦</a>
+              <a href="#" aria-label="Facebook"   class="social-icon">📘</a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="c-name">Name</label>
+              <input type="text" id="c-name" placeholder="Your full name" required />
+              <span class="form-error" id="err-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email</label>
+              <input type="email" id="c-email" placeholder="you@example.com" required />
+              <span class="form-error" id="err-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" rows="5" placeholder="Tell us your goal…" required></textarea>
+              <span class="form-error" id="err-msg"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message 🚀</button>
+            <div class="form-success" id="form-success">✅ Message sent! We'll get back to you within 24 hours.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" style="font-size:1.6rem">FitVers<span>Pro</span></a>
+          <p>Empowering athletes and everyday people to build stronger, healthier lives through science-backed fitness.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#workout">Workout</a></li>
+            <li><a href="#calculator">Calculators</a></li>
+            <li><a href="#motivation">Motivation</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Training</h5>
+          <ul>
+            <li><a href="#workout">Chest</a></li>
+            <li><a href="#workout">Back</a></li>
+            <li><a href="#workout">Legs</a></li>
+            <li><a href="#workout">Arms</a></li>
+            <li><a href="#workout">Cardio</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Nutrition</h5>
+          <ul>
+            <li><a href="#nutrition">Meal Plans</a></li>
+            <li><a href="#protein">Protein Guide</a></li>
+            <li><a href="#nutrition">Healthy Fats</a></li>
+            <li><a href="#nutrition">Hydration</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FitVers_Pro. All Rights Reserved. Made with ❤️ for the iron community.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top" title="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
